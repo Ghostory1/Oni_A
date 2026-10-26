@@ -25646,6 +25646,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1d9afbe32d7d0924fb358090194aa9bf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
+  groundCheckDistance: 0.05
+  wallCheckDistance: 0.55
+  whatIsGround:
+    serializedVersion: 2
+    m_Bits: 64
+  primaryWallCheck: {fileID: 174194972}
+  secondaryWallCheck: {fileID: 1446276608}
+  groundDetected: 0
+  wallDetected: 0
   wallJumpForce: {x: 6, y: 12}
   attackVelocity:
   - {x: 3.5, y: 1.5}
@@ -25661,15 +25670,6 @@ MonoBehaviour:
   wallSlideMultiplier: 0.809
   dashDuration: 0.3
   dashSpeed: 20
-  groundCheckDistance: 0.05
-  wallCheckDistance: 0.55
-  whatIsGround:
-    serializedVersion: 2
-    m_Bits: 64
-  primaryWallCheck: {fileID: 174194972}
-  secondaryWallCheck: {fileID: 1446276608}
-  groundDetected: 0
-  wallDetected: 0
 --- !u!4 &522212391
 Transform:
   m_ObjectHideFlags: 0

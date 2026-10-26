@@ -77,3 +77,8 @@ Player
 ## TileMap - 디버그용 타일맵 제작
  - 무한맵 로직 작성
 
+## EnemyState 
+ - Enemy 스크립트를 추가하기 위해 
+ 	- EntityState 추가 - PlayerState와 분리
+ 	- Player - Entity 분리 
+
