@@ -47,6 +47,9 @@ TagManager:
   - name: Ground
     uniqueID: 401473491
     locked: 0
+  - name: Enemy
+    uniqueID: 2344336619
+    locked: 0
   - name: Player
     uniqueID: 2396788603
     locked: 0

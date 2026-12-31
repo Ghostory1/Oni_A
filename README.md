@@ -82,3 +82,5 @@ Player
  	- EntityState 추가 - PlayerState와 분리
  	- Player - Entity 분리 
 
+## Enemy_Skeleton 생성
+ - Idle, Move State 추가
